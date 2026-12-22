@@ -1,0 +1,80 @@
+
+# ==========================================
+# GENERAL
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# ==========================================
+# JAVA / SPRING BOOT / MAVEN
+# ==========================================
+**/target/
+**/build/
+**/out/
+**/.classpath
+**/.project
+**/.settings/
+**/bin/
+**/*.class
+
+# Maven wrapper JAR should be committed if present
+# Keep mvnw, mvnw.cmd and .mvn/wrapper files
+
+# ==========================================
+# ANGULAR / NODE
+# ==========================================
+**/node_modules/
+**/dist/
+**/coverage/
+**/.angular/
+**/tmp/
+**/temp/
+
+# ==========================================
+# ENVIRONMENT / SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+**/secrets/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks
+
+# ==========================================
+# IDE
+# ==========================================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# TEST / CACHE
+# ==========================================
+**/.cache/
+**/.eslintcache
+**/.sass-cache/
+**/test-results/
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
